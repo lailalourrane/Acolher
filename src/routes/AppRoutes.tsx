@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { MainLayout } from '../components/layout/MainLayout';
+import { DashboardPage } from '../pages/Dashboard';
 
 function Placeholder({ title }: { title: string }) {
   return (
@@ -17,7 +18,7 @@ export function AppRoutes() {
     <BrowserRouter>
       <Routes>
         <Route element={<MainLayout />}>
-          <Route path="/" element={<Placeholder title="Dashboard da Gestão Pedagógica" />} />
+          <Route path="/" element={<DashboardPage />} />
           <Route path="/alunos" element={<Placeholder title="Lista de Alunos" />} />
           <Route path="/alunos/:id" element={<Placeholder title="Prontuário Unificado do Aluno" />} />
           <Route path="/transicoes" element={<Placeholder title="Central de Transição Escolar" />} />

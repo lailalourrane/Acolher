@@ -42,7 +42,7 @@ export function Header() {
             <User className="w-5 h-5" />
           </div>
           <div className="leading-tight hidden sm:block">
-            <p className="text-sm font-semibold text-slate-800">Mariana Costa</p>
+            <p className="text-sm font-semibold text-slate-800">Usuário</p>
             <p className="text-xs text-slate-600">Coordenação Pedagógica</p>
           </div>
         </div>
