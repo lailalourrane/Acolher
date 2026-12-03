@@ -1,0 +1,9 @@
+/**
+ * pessoal, já deixei todas as rotas prontas aqui com um Placeholder só pra rodar certinho.
+ * quando forem conectar a tela de vocês:
+ * 1. criem a página dentro da pasta de vocês em `src/pages/`.
+ * 2. importem e troquem o <Placeholder /> da rota de vocês pelo componente real.
+ *
+ * Obs: não precisa colocar Sidebar nem Header na página, o MainLayout já puxa os dois sozinho.
+ * Tentem não mexer nas rotas dos outros pra evitar conflito no git, e se precisarem criar alguma rota nova só avisar!
+ */

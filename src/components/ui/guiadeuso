@@ -1,0 +1,8 @@
+Verde principal para botões, textos de destaque, etc: #1B5E3A
+Verde Suave (fundo do Header e item ativo da Sidebar): #DDF0E3
+Fundo da Aplicação: #F5F8F6
+Cards: #FFFFFF com borda #E2ECE5
+Badges de Status: Verde claro (#DDF0E3 / #1B5E3A — Concluído/Alto)
+Amarelo suave (#FEF3C7 / #B45309 — Em andamento/Atenção)
+Azul claro (#DBEAFE / #1D4ED8 — Em progresso)
+para os badges ja tem as cores tanto para tema claro tanto para tema escuro
