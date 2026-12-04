@@ -221,3 +221,60 @@ export const transicoesIniciais: TransicaoEscolar[] = [
     confirmacaoLeitura: true,
   },
 ];
+
+
+// Alterações
+
+export const mensagensIniciais = [
+    {
+        id: 1,
+        alunoId: '1',
+        autor: 'Prof. Gabriel Santos',
+        perfil: 'Escola',
+        texto: 'Olá! Hoje Pedro participou muito bem da atividade. Ele usou a rotina visual de forma muito independente.',
+        hora: '14:30',
+        lida: true,
+    },
+    {
+        id: 2,
+        alunoId: '1',
+        autor: 'Ana Silva',
+        perfil: 'Família',
+        texto: 'Que notícia maravilhosa, Professor! Ficamos muito felizes em saber que ele está se adaptando bem.',
+        hora: '14:35',
+        lida: true,
+    },
+    {
+        id: 3,
+        alunoId: '1',
+        autor: 'Prof. Gabriel Santos',
+        perfil: 'Escola',
+        texto: 'Com certeza! Seguiremos estimulando esse progresso por aqui. Qualquer dúvida estou à disposição.',
+        hora: '14:42',
+        lida: false,
+    },
+];
+
+export const profissionaisIniciais = [
+    {
+        id: 1,
+        nome: 'Dra. Maria Silva',
+        area: 'Fonoaudióloga',
+        autorizado: true,
+    },
+    {
+        id: 2,
+        nome: 'Dr. João Pereira',
+        area: 'Psicólogo',
+        autorizado: true,
+    },
+];
+
+export const reuniaoInicial = {
+    data: '2026-12-10',
+    hora: '14:00',
+    local: 'Sala de Reuniões',
+};
+
+export const ataInicial =
+    'Reunião de alinhamento: acompanhamento da rotina, estratégias de comunicação e próximos objetivos pedagógicos.';
